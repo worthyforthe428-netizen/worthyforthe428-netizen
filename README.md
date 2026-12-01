@@ -49,10 +49,9 @@ Right now I build small but creative projects for myself — and I'm levelling u
   <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
@@ -63,10 +62,10 @@ Right now I build small but creative projects for myself — and I'm levelling u
 
 | Project | What it is | Stack |
 |---|---|---|
-| ⏱️ [ArduinoNano-timer](https://github.com/worthyforthe428-netizen/ArduinoNano-timer) | Timer built on an Arduino Nano | C++ |
-| 🤖 [TelegramWaifu](https://github.com/worthyforthe428-netizen/TelegramWaifu) | Telegram bot | Python |
+| ⏱️ [ArduinoNano-timer](https://github.com/worthyforthe428-netizen/ArduinoNano-timer) | Timer built on an Arduino Nano | C/C++ |
+| 🤖 [Spining-Apple](https://github.com/worthyforthe428-netizen/Spining-Apple) | Spining apple inside of terminal | Python |
 | 🦀 [RustTaskManager](https://github.com/worthyforthe428-netizen/RustTaskManager) | Task manager written in Rust | Rust |
-| 🌍 [Geolocal_site](https://github.com/worthyforthe428-netizen/Geolocal_site) | Site for finding a user's geolocation | HTML |
+| 🦀 [Electron-terminal](https://github.com/worthyforthe428-netizen/Electron-terminal) | terminal written in Rust | Rust |
 
 ---
 
