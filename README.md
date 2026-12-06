@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=2000&color=FE428E&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I%27m+Worthy+%F0%9F%91%8B" alt="Hi, I'm Worthy 👋" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=2000&color=FE428E&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I%27m+Worthy+%F0%9F%91%8B" alt="Hi, I'm Worthy " />
   </a>
 </p>
 <h3 align="center">Arduino • ESP32 • Embedded tinkerer 🛠️</h3>
