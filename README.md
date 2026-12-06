@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm Worthy </h1>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=2000&color=FE428E&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I%27m+Worthy+%F0%9F%91%8B" alt="Hi, I'm Worthy 👋" />
+  </a>
+</p>
 <h3 align="center">Arduino • ESP32 • Embedded tinkerer 🛠️</h3>
 
 <p align="center">
@@ -17,7 +21,7 @@ I build small but creative projects with **Arduino** and **ESP32**, and I'm leve
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arduino,c,cpp,python,raspberrypi,bash,linux,vscode,git&theme=dark" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=arduino,c,cpp,rust,python,raspberrypi,bash,linux,vscode,git&theme=dark" alt="Tech stack" />
   </a>
 </p>
 
