@@ -3,7 +3,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=2000&color=FE428E&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I%27m+Worthy+%F0%9F%91%8B" alt="Hi, I'm Worthy" />
   </a>
 </p>
-<h3 align="center">Arduino • ESP32 • Embedded tinkerer 🛠️</h3>
+<h3 align="center">Raspberry Pi • ESP32 • Embedded tinkerer 🛠️</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=worthyforthe428-netizen&color=fe428e&style=flat-square&label=Profile+views" alt="Profile views" />
