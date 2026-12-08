@@ -21,7 +21,7 @@ I build small but creative projects with **Arduino** and **ESP32**, and I'm leve
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=claude,c,cpp,rust,python,raspberrypi,bash,linux,neovim,git&theme=dark" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,raspberrypi,bash,linux,neovim,git&theme=dark" alt="Tech stack" />
   </a>
 </p>
 
