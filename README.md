@@ -36,7 +36,7 @@ I'm from Ukraine and I'm starting out as a PCB designer. I began with Arduino an
 | **Board** | 2 layers, 21 × 51 mm, castellated edges, SWD pads |
 | **Buttons** | Boot and restart |
 
-### STM32 USB-C board (in progress)
+### STM32 USB-C board
 
 <p align="center">
   <img src="stm32-top.png" height="300" alt="STM32F042 USB-C board, 3D render" />
