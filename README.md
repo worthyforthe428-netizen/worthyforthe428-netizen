@@ -22,9 +22,9 @@ I'm from Ukraine and I'm starting out as a PCB designer. I began with Arduino an
 ### [RP2040 board in the Raspberry Pi Pico format](https://github.com/worthyforthe428-netizen/Raspberry-Pi-Pico-Design-PCB)
 
 <p align="center">
-  <img src="images/pico-top.png" height="420" alt="Front of the RP2040 board, 3D render" />
+  <img src="pico-top.png" height="420" alt="Front of the RP2040 board, 3D render" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/pico-bottom.png" height="420" alt="Back of the RP2040 board, 3D render" />
+  <img src="pico-bottom.png" height="420" alt="Back of the RP2040 board, 3D render" />
 </p>
 
 | | |
@@ -39,7 +39,7 @@ I'm from Ukraine and I'm starting out as a PCB designer. I began with Arduino an
 ### STM32 USB-C board (in progress)
 
 <p align="center">
-  <img src="images/stm32-top.png" height="300" alt="STM32F042 USB-C board, 3D render" />
+  <img src="stm32-top.png" height="300" alt="STM32F042 USB-C board, 3D render" />
 </p>
 
 A small board with an STM32F042F6, a USB-C connector and an LP5912 3.3 V regulator. I'm still finishing the routing.
